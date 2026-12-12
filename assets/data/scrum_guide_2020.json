@@ -1,0 +1,226 @@
+[
+  {
+    "id": "definition",
+    "category": "Overview",
+    "categoryVi": "Overview",
+    "titleEn": "Scrum Definition",
+    "titleVi": "Scrum Definition",
+    "contentEn": "Scrum is a lightweight framework that helps people, teams and organizations generate value through adaptive solutions for complex problems.\n\nIn a nutshell, Scrum requires a Scrum Master to foster an environment where:\n1. A Product Owner orders the work for a complex problem into a Product Backlog.\n2. The Scrum Team turns a selection of the work into an Increment of value during a Sprint.\n3. The Scrum Team and its stakeholders inspect the results and adapt for the next Sprint.\n4. Repeat.\n\nScrum is simple. Try it as is and determine if its philosophy, theory, and structure help to achieve goals and create value. The Scrum framework is purposefully incomplete, only defining the parts required to implement Scrum theory. Scrum is built upon by the collective intelligence of the people using it. Rather than provide people with detailed instructions, the rules of Scrum guide their relationships and interactions.",
+    "contentVi": "Scrum is a lightweight framework that helps people, teams and organizations generate value through adaptive solutions for complex problems.",
+    "examTips": [
+      "EXAM TRAP: Scrum is a lightweight 'Framework', NOT a 'Methodology' or a definitive 'Process'.",
+      "EXAM TRAP: Scrum is 'purposefully incomplete'—it defines only the parts required to implement Scrum theory and leaves specific techniques up to the team.",
+      "Rather than providing detailed step-by-step instructions, Scrum rules guide relationships and interactions."
+    ]
+  },
+  {
+    "id": "theory",
+    "category": "Overview",
+    "categoryVi": "Overview",
+    "titleEn": "Scrum Theory & 3 Pillars",
+    "titleVi": "Scrum Theory & 3 Pillars",
+    "contentEn": "Scrum is founded on empiricism and lean thinking. Empiricism asserts that knowledge comes from experience and making decisions based on what is observed. Lean thinking reduces waste and focuses on the essentials.\n\nScrum employs an iterative, incremental approach to optimize predictability and to control risk. Scrum engages groups of people who collectively have all the skills and expertise to do the work and share or acquire such skills as needed.\n\nScrum combines four formal events for inspection and adaptation within a containing event, the Sprint. These events work because they implement the empirical Scrum pillars of transparency, inspection, and adaptation.\n\n1. Transparency: The emergent process and work must be visible to those performing the work as well as those receiving the work. With Scrum, important decisions are based on the perceived state of its three formal artifacts. Artifacts that have low transparency can lead to decisions that diminish value and increase risk.\n\n2. Inspection: The Scrum artifacts and the progress toward agreed goals must be inspected frequently and diligently to detect potentially undesirable variances or problems. To help with inspection, Scrum provides cadence in the form of its five events. Inspection enables adaptation. Inspection without adaptation is considered pointless.\n\n3. Adaptation: If any aspects of a process deviate outside acceptable limits or if the resulting product is unacceptable, the process being applied or the materials being produced must be adjusted. The adjustment must be made as soon as possible to minimize further deviation.",
+    "contentVi": "Scrum is founded on empiricism and lean thinking.",
+    "examTips": [
+      "EXAM TRAP: Scrum is founded on TWO things in the 2020 Guide: 'Empiricism' and 'Lean Thinking'.",
+      "EXAM TRAP: The 3 empirical pillars are Transparency, Inspection, and Adaptation (watch out for fake options like 'Communication' or 'Agility').",
+      "Inspection without adaptation is considered pointless!"
+    ]
+  },
+  {
+    "id": "values",
+    "category": "Overview",
+    "categoryVi": "Overview",
+    "titleEn": "Scrum Values",
+    "titleVi": "Scrum Values",
+    "contentEn": "Successful use of Scrum depends on people becoming more proficient in living five values:\n\n1. Commitment: The Scrum Team commits to achieving its goals and to supporting each other.\n2. Focus: Their primary focus is on the work of the Sprint to make the best possible progress toward these goals.\n3. Openness: The Scrum Team and its stakeholders are open about the work and the challenges.\n4. Respect: Scrum Team members respect each other to be capable, independent people, and are respected as such by the people they work with.\n5. Courage: The Scrum Team members have the courage to do the right thing, to work on tough problems.\n\nThese values give direction to the Scrum Team with regard to their work, actions, and behavior. The decisions that are made, the steps taken, and the way Scrum is used should reinforce these values, not diminish or undermine them.",
+    "contentVi": "Commitment, Focus, Openness, Respect, Courage.",
+    "examTips": [
+      "Mnemonic for the 5 Scrum Values: FORCC (Focus, Openness, Respect, Courage, Commitment).",
+      "EXAM TRAP: 'Commitment' means committing to achieving goals and supporting each other—NOT guaranteeing 100% delivery of every planned task regardless of learning."
+    ]
+  },
+  {
+    "id": "scrum_team",
+    "category": "Team",
+    "categoryVi": "Team",
+    "titleEn": "The Scrum Team",
+    "titleVi": "The Scrum Team",
+    "contentEn": "The fundamental unit of Scrum is a small team of people, a Scrum Team. The Scrum Team consists of one Scrum Master, one Product Owner, and Developers. Within a Scrum Team, there are no sub-teams or hierarchies. It is a cohesive unit of professionals focused on one objective at a time, the Product Goal.\n\nScrum Teams are cross-functional, meaning the members have all the skills necessary to create value each Sprint. They are also self-managing, meaning they internally decide who does what, when, and how.\n\nThe Scrum Team is small enough to remain nimble and large enough to complete significant work within a Sprint, typically 10 or fewer people. In general, we have found that smaller teams communicate better and are more productive. If Scrum Teams become too large, they should consider reorganizing into multiple cohesive Scrum Teams, each focused on the same product. Therefore, they should share the same Product Goal, Product Backlog, and Product Owner.\n\nThe Scrum Team is responsible for all product-related activities from stakeholder collaboration, verification, maintenance, operation, experimentation, research and development, and anything else that might be required. They are structured and empowered by the organization to manage their own work. Fulfilling these accountabilities is a collective responsibility.",
+    "contentVi": "The Scrum Team consists of one Scrum Master, one Product Owner, and Developers.",
+    "examTips": [
+      "MAJOR 2020 UPDATE: Scrum Teams are 'SELF-MANAGING' (they decide who does what, when, and how), replacing 'self-organizing' from 2017.",
+      "EXAM TRAP: There are NO sub-teams, NO hierarchies, NO Project Manager, and NO Lead Developer role in a Scrum Team.",
+      "Recommended size: 'Typically 10 or fewer people'.",
+      "Multiple Scrum Teams working on the same product MUST share one Product Goal, one Product Backlog, and one Product Owner."
+    ]
+  },
+  {
+    "id": "developers",
+    "category": "Team",
+    "categoryVi": "Team",
+    "titleEn": "Developers Accountabilities",
+    "titleVi": "Developers Accountabilities",
+    "contentEn": "Developers are the people in the Scrum Team that are committed to creating any aspect of a usable Increment each Sprint.\n\nThe specific skills needed by the Developers are often broad and will vary with the domain of work. However, the Developers are always accountable for:\n- Creating a plan for the Sprint, the Sprint Backlog;\n- Instilling quality by adhering to a Definition of Done;\n- Adapting their plan each day toward the Sprint Goal; and,\n- Holding each other accountable as professionals.",
+    "contentVi": "Developers are committed to creating any aspect of a usable Increment each Sprint.",
+    "examTips": [
+      "EXAM TRAP: 'Developers' includes everyone creating the Increment (testers, designers, analysts, engineers)—not just software programmers.",
+      "Only Developers own and update the Sprint Backlog during the Sprint.",
+      "Only the Developers doing the work are responsible for sizing/estimating Product Backlog items."
+    ]
+  },
+  {
+    "id": "product_owner",
+    "category": "Team",
+    "categoryVi": "Team",
+    "titleEn": "Product Owner Accountabilities",
+    "titleVi": "Product Owner Accountabilities",
+    "contentEn": "The Product Owner is accountable for maximizing the value of the product resulting from the work of the Scrum Team. How this is done may vary widely across organizations, Scrum Teams, and individuals.\n\nThe Product Owner is also accountable for effective Product Backlog management, which includes:\n- Developing and explicitly communicating the Product Goal;\n- Creating and clearly communicating Product Backlog items;\n- Ordering Product Backlog items; and,\n- Ensuring that the Product Backlog is transparent, visible and understood.\n\nThe Product Owner may do the above work or may delegate the responsibility to others. Regardless, the Product Owner remains accountable.\n\nFor Product Owners to succeed, the entire organization must respect their decisions. These decisions are visible in the content and ordering of the Product Backlog, and through the inspectable Increment at the Sprint Review.\n\nThe Product Owner is one person, not a committee. The Product Owner may represent the needs of many stakeholders in the Product Backlog. Those wanting to change the Product Backlog can do so by trying to convince the Product Owner.",
+    "contentVi": "The Product Owner is accountable for maximizing the value of the product.",
+    "examTips": [
+      "CLASSIC TRAP: The Product Owner is ONE PERSON, never a committee.",
+      "The PO is accountable for maximizing product value and effective Product Backlog management.",
+      "The PO may delegate backlog tasks to Developers, but the PO always remains accountable.",
+      "Anyone wanting to change the Product Backlog must convince the Product Owner."
+    ]
+  },
+  {
+    "id": "scrum_master",
+    "category": "Team",
+    "categoryVi": "Team",
+    "titleEn": "Scrum Master Accountabilities",
+    "titleVi": "Scrum Master Accountabilities",
+    "contentEn": "The Scrum Master is accountable for establishing Scrum as defined in the Scrum Guide. They do this by helping everyone understand Scrum theory and practice, both within the Scrum Team and the organization.\n\nThe Scrum Master is accountable for the Scrum Team’s effectiveness. They do this by enabling the Scrum Team to improve its practices, within the Scrum framework.\n\nScrum Masters are true leaders who serve the Scrum Team and the larger organization.\n\nThe Scrum Master serves the Scrum Team in several ways, including:\n- Coaching the team members in self-management and cross-functionality;\n- Helping the Scrum Team focus on creating high-value Increments that meet the Definition of Done;\n- Causing the removal of impediments to the Scrum Team’s progress; and,\n- Ensuring that all Scrum events take place and are positive, productive, and kept within the timebox.\n\nThe Scrum Master serves the Product Owner in several ways, including:\n- Helping find techniques for effective Product Goal definition and Product Backlog management;\n- Helping the Scrum Team understand the need for clear and concise Product Backlog items;\n- Helping establish empirical product planning for a complex environment; and,\n- Facilitating stakeholder collaboration as requested or needed.\n\nThe Scrum Master serves the organization in several ways, including:\n- Leading, training, and coaching the organization in its Scrum adoption;\n- Planning and advising Scrum implementations within the organization;\n- Helping employees and stakeholders understand and enact an empirical approach for complex work; and,\n- Removing barriers between stakeholders and Scrum Teams.",
+    "contentVi": "The Scrum Master is accountable for the Scrum Team's effectiveness.",
+    "examTips": [
+      "2020 UPDATE: Scrum Masters are described as 'TRUE LEADERS WHO SERVE' (updated from 'servant-leader') and are accountable for the Scrum Team's effectiveness.",
+      "The Scrum Master NEVER assigns tasks, manages HR performance, or acts as a boss.",
+      "Key duties: coaching self-management, removing impediments, and ensuring events stay positive, productive, and within timeboxes."
+    ]
+  },
+  {
+    "id": "sprint",
+    "category": "Events",
+    "categoryVi": "Events",
+    "titleEn": "The Sprint",
+    "titleVi": "The Sprint",
+    "contentEn": "Sprints are the heartbeat of Scrum, where ideas are turned into value. They are fixed length events of one month or less to create consistency. A new Sprint starts immediately after the conclusion of the previous Sprint.\n\nAll the work necessary to achieve the Product Goal, including Sprint Planning, Daily Scrums, Sprint Review, and Sprint Retrospective, happen within Sprints.\n\nDuring the Sprint:\n- No changes are made that would endanger the Sprint Goal;\n- Quality does not decrease;\n- The Product Backlog is refined as needed; and,\n- Scope may be clarified and renegotiated with the Product Owner as more is learned.\n\nSprints enable predictability by ensuring inspection and adaptation of progress toward a Product Goal at least every calendar month. When a Sprint’s horizon is too long the Sprint Goal may become invalid, complexity may rise, and risk may increase. Shorter Sprints can be employed to generate more learning cycles and limit risk of cost and effort to a smaller time frame. Each Sprint may be considered a short project.\n\nA Sprint could be cancelled if the Sprint Goal becomes obsolete. Only the Product Owner has the authority to cancel the Sprint.",
+    "contentVi": "Sprints are fixed length events of one month or less.",
+    "examTips": [
+      "EXAM TRAP: Sprint duration is fixed at 'one month or less'—never longer than one calendar month.",
+      "A new Sprint starts IMMEDIATELY after the conclusion of the previous Sprint (there is no 'Sprint 0', 'Hardening Sprint', or gap between Sprints).",
+      "ONLY the Product Owner has the authority to cancel a Sprint, and only if the Sprint Goal becomes obsolete."
+    ]
+  },
+  {
+    "id": "sprint_planning",
+    "category": "Events",
+    "categoryVi": "Events",
+    "titleEn": "Sprint Planning",
+    "titleVi": "Sprint Planning",
+    "contentEn": "Sprint Planning initiates the Sprint by laying out the work to be performed for the Sprint. This resulting plan is created by the collaborative work of the entire Scrum Team.\n\nThe Product Owner ensures that attendees are prepared to discuss the most important Product Backlog items and how they map to the Product Goal. The Scrum Team may also invite other people to attend Sprint Planning to provide advice.\n\nSprint Planning addresses the following three topics:\n\nTopic One: Why is this Sprint valuable?\nThe Product Owner proposes how the product could increase its value and utility in the current Sprint. The whole Scrum Team then collaborates to define a Sprint Goal that communicates why the Sprint is valuable to stakeholders. The Sprint Goal must be finalized prior to the end of Sprint Planning.\n\nTopic Two: What can be Done this Sprint?\nThrough discussion with the Product Owner, the Developers select items from the Product Backlog to include in the current Sprint. The Scrum Team may refine these items during this process, which increases understanding and confidence.\n\nTopic Three: How will the chosen work get done?\nFor each selected Product Backlog item, the Developers plan the work necessary to create an Increment that meets the Definition of Done. This is often done by decomposing Product Backlog items into smaller work items of one day or less. How this is done is at the sole discretion of the Developers. No one else tells them how to turn Product Backlog items into Increments of value.\n\nThe Sprint Goal, the Product Backlog items selected for the Sprint, plus the plan for delivering them are together referred to as the Sprint Backlog.\n\nSprint Planning is timeboxed to a maximum of eight hours for a one-month Sprint. For shorter Sprints, the event is usually shorter.",
+    "contentVi": "Sprint Planning addresses three topics: Why, What, and How.",
+    "examTips": [
+      "EXAM TRAP: Sprint Planning covers 3 Topics in 2020: Topic 1 (Why is this Sprint valuable?), Topic 2 (What can be Done?), Topic 3 (How will the chosen work get done?).",
+      "Timebox: Maximum of 8 HOURS for a one-month Sprint (shorter for shorter Sprints).",
+      "How the work gets done (Topic 3) is at the SOLE discretion of the Developers."
+    ]
+  },
+  {
+    "id": "daily_scrum",
+    "category": "Events",
+    "categoryVi": "Events",
+    "titleEn": "Daily Scrum",
+    "titleVi": "Daily Scrum",
+    "contentEn": "The purpose of the Daily Scrum is to inspect progress toward the Sprint Goal and adapt the Sprint Backlog as necessary, adjusting the upcoming planned work.\n\nThe Daily Scrum is a 15-minute event for the Developers of the Scrum Team. To reduce complexity, it is held at the same time and place every working day of the Sprint. If the Product Owner or Scrum Master are actively working on items in the Sprint Backlog, they participate as Developers.\n\nThe Developers can select whatever structure and techniques they want, as long as their Daily Scrum focuses on progress toward the Sprint Goal and produces an actionable plan for the next day of work. This creates focus and improves self-management.\n\nDaily Scrums improve communications, identify impediments, promote quick decision-making, and consequently eliminate the need for other meetings.\n\nThe Daily Scrum is not the only time Developers are allowed to adjust their plan. They often meet throughout the day for more detailed discussions about adapting or re-planning the rest of the Sprint’s work.",
+    "contentVi": "The Daily Scrum is a 15-minute event for the Developers.",
+    "examTips": [
+      "BIGGEST EXAM TRAP: The Daily Scrum is an event FOR THE DEVELOPERS. The PO and SM do not have to attend unless they are actively working on Sprint Backlog items as Developers.",
+      "Timebox: Strictly 15 MINUTES regardless of Sprint length or team size.",
+      "It is NOT a status meeting for management or the Scrum Master!",
+      "2020 UPDATE: The classic 3 Daily Scrum questions were removed—Developers can choose whatever structure they want."
+    ]
+  },
+  {
+    "id": "sprint_review",
+    "category": "Events",
+    "categoryVi": "Events",
+    "titleEn": "Sprint Review",
+    "titleVi": "Sprint Review",
+    "contentEn": "The purpose of the Sprint Review is to inspect the outcome of the Sprint and determine future adaptations. The Scrum Team presents the results of their work to key stakeholders and progress toward the Product Goal is discussed.\n\nDuring the event, the Scrum Team and stakeholders review what was accomplished in the Sprint and what has changed in their environment. Based on this information, attendees collaborate on what to do next. The Product Backlog may also be adjusted to meet new opportunities. The Sprint Review is a working session and the Scrum Team should avoid limiting it to a presentation.\n\nThe Sprint Review is the second to last event of the Sprint and is timeboxed to a maximum of four hours for a one-month Sprint. For shorter Sprints, the event is usually shorter.",
+    "contentVi": "The Sprint Review is a working session to inspect the outcome of the Sprint.",
+    "examTips": [
+      "EXAM TRAP: The Sprint Review is a collaborative WORKING SESSION with stakeholders—never limit it to a one-way demo presentation!",
+      "The Sprint Review is NEVER a gate to releasing value (Increments can be released anytime during the Sprint).",
+      "Timebox: Maximum of 4 HOURS for a one-month Sprint."
+    ]
+  },
+  {
+    "id": "sprint_retrospective",
+    "category": "Events",
+    "categoryVi": "Events",
+    "titleEn": "Sprint Retrospective",
+    "titleVi": "Sprint Retrospective",
+    "contentEn": "The purpose of the Sprint Retrospective is to plan ways to increase quality and effectiveness.\n\nThe Scrum Team inspects how the last Sprint went with regards to individuals, interactions, processes, tools, and their Definition of Done. Inspected elements often vary with the domain of work. Assumptions that led them astray are identified and their origins explored. The Scrum Team discusses what went well during the Sprint, what problems it encountered, and how those problems were (or were not) solved.\n\nThe Scrum Team identifies the most helpful changes to improve its effectiveness. The most impactful improvements are addressed as soon as possible. They may even be added to the Sprint Backlog for the next Sprint.\n\nThe Sprint Retrospective concludes the Sprint. It is timeboxed to a maximum of three hours for a one-month Sprint. For shorter Sprints, the event is usually shorter.",
+    "contentVi": "The Sprint Retrospective concludes the Sprint and plans ways to increase quality and effectiveness.",
+    "examTips": [
+      "The Sprint Retrospective concludes the Sprint and is attended by the ENTIRE Scrum Team (PO, SM, Developers).",
+      "2020 UPDATE: Improvements 'may even be added' to the next Sprint Backlog, but it is NO LONGER mandatory to put at least one improvement item in every Sprint Backlog (a 2017 rule).",
+      "Timebox: Maximum of 3 HOURS for a one-month Sprint."
+    ]
+  },
+  {
+    "id": "artifacts",
+    "category": "Artifacts",
+    "categoryVi": "Artifacts",
+    "titleEn": "Scrum Artifacts & Commitments",
+    "titleVi": "Scrum Artifacts & Commitments",
+    "contentEn": "Scrum’s artifacts represent work or value. They are designed to maximize transparency of key information. Thus, everyone inspecting them has the same basis for adaptation.\n\nEach artifact contains a commitment to ensure it provides information that enhances transparency and focus against which progress can be measured:\n\n1. For the Product Backlog it is the Product Goal.\n2. For the Sprint Backlog it is the Sprint Goal.\n3. For the Increment it is the Definition of Done.\n\nThese commitments exist to reinforce empiricism and the Scrum values for the Scrum Team and their stakeholders.",
+    "contentVi": "Each Scrum artifact contains a specific commitment.",
+    "examTips": [
+      "GUARANTEED EXAM QUESTION — Memorize each Artifact's Commitment:\n• Product Backlog -> Product Goal\n• Sprint Backlog -> Sprint Goal\n• Increment -> Definition of Done"
+    ]
+  },
+  {
+    "id": "product_backlog",
+    "category": "Artifacts",
+    "categoryVi": "Artifacts",
+    "titleEn": "Product Backlog & Product Goal",
+    "titleVi": "Product Backlog & Product Goal",
+    "contentEn": "The Product Backlog is an emergent, ordered list of what is needed to improve the product. It is the single source of work undertaken by the Scrum Team.\n\nProduct Backlog items that can be Done by the Scrum Team within one Sprint are deemed ready for selection in a Sprint Planning event. They usually acquire this degree of transparency after refining activities. Product Backlog refinement is the act of breaking down and further defining Product Backlog items into smaller more precise items. This is an ongoing activity to add details, such as a description, order, and size. Attributes often vary with the domain of work. The Developers who will be doing the work are responsible for the sizing.\n\nCommitment: Product Goal\nThe Product Goal describes a future state of the product which can serve as a target for the Scrum Team to plan against. The Product Goal is in the Product Backlog. The rest of the Product Backlog emerges to define “what” will fulfill the Product Goal. The Scrum Team must fulfill or abandon one goal before taking on the next.",
+    "contentVi": "The Product Backlog is an emergent, ordered list and the single source of work.",
+    "examTips": [
+      "The Product Backlog is the SINGLE source of work undertaken by the Scrum Team.",
+      "The Developers who will be doing the work are responsible for sizing/estimating items.",
+      "The Scrum Team must fulfill (or abandon) ONE Product Goal before taking on the next."
+    ]
+  },
+  {
+    "id": "sprint_backlog",
+    "category": "Artifacts",
+    "categoryVi": "Artifacts",
+    "titleEn": "Sprint Backlog & Sprint Goal",
+    "titleVi": "Sprint Backlog & Sprint Goal",
+    "contentEn": "The Sprint Backlog is composed of the Sprint Goal (why), the set of Product Backlog items selected for the Sprint (what), as well as an actionable plan for delivering the Increment (how).\n\nThe Sprint Backlog is a plan by and for the Developers. It is a highly visible, real-time picture of the work that the Developers plan to accomplish during the Sprint in order to achieve the Sprint Goal. Consequently, the Sprint Backlog is updated throughout the Sprint as more is learned. It should have enough detail that they can inspect their progress in the Daily Scrum.\n\nCommitment: Sprint Goal\nThe Sprint Goal is the single objective for the Sprint. Although the Sprint Goal is a commitment by the Developers, it provides flexibility in terms of the exact work needed to achieve it. The Sprint Goal also creates coherence and focus, encouraging the Scrum Team to work together rather than on separate initiatives.\n\nThe Sprint Goal is created during the Sprint Planning event and then added to the Sprint Backlog. As the Developers work during the Sprint, they keep the Sprint Goal in mind. If the work turns out to be different than they expected, they collaborate with the Product Owner to negotiate the scope of the Sprint Backlog within the Sprint without affecting the Sprint Goal.",
+    "contentVi": "The Sprint Backlog is a plan by and for the Developers.",
+    "examTips": [
+      "EXAM TRAP: The Sprint Backlog is a plan BY AND FOR THE DEVELOPERS—nobody else can modify it.",
+      "Sprint Backlog = Sprint Goal (why) + Selected PBIs (what) + Actionable Plan (how).",
+      "Scope may be renegotiated with the PO during the Sprint, but the Sprint Goal itself does NOT change."
+    ]
+  },
+  {
+    "id": "increment",
+    "category": "Artifacts",
+    "categoryVi": "Artifacts",
+    "titleEn": "Increment & Definition of Done",
+    "titleVi": "Increment & Definition of Done",
+    "contentEn": "An Increment is a concrete stepping stone toward the Product Goal. Each Increment is additive to all prior Increments and thoroughly verified, ensuring that all Increments work together. In order to provide value, the Increment must be usable.\n\nMultiple Increments may be created within a Sprint. The sum of the Increments is presented at the Sprint Review thus supporting empiricism. However, an Increment may be delivered to stakeholders prior to the end of the Sprint. The Sprint Review should never be considered a gate to releasing value.\n\nWork cannot be considered part of an Increment unless it meets the Definition of Done.\n\nCommitment: Definition of Done\nThe Definition of Done is a formal description of the state of the Increment when it meets the quality measures required for the product.\n\nThe moment a Product Backlog item meets the Definition of Done, an Increment is born.\n\nThe Definition of Done creates transparency by providing everyone a shared understanding of what work was completed as part of the Increment. If a Product Backlog item does not meet the Definition of Done, it cannot be released or even presented at the Sprint Review. Instead, it returns to the Product Backlog for future consideration.\n\nIf the Definition of Done for an artifact is part of the standards of the organization, all Scrum Teams must follow it as a minimum. If it is not an organizational standard, the Scrum Team must create a Definition of Done appropriate for the product.",
+    "contentVi": "The moment a Product Backlog item meets the Definition of Done, an Increment is born.",
+    "examTips": [
+      "HIGH-FREQUENCY TRAP: MULTIPLE Increments may be created within a single Sprint.",
+      "EXAM TRAP: An Increment may be delivered/released to stakeholders PRIOR to the end of the Sprint—never treat Sprint Review as a release gate!",
+      "If a Product Backlog item does not meet the Definition of Done, it cannot be released or even presented at the Sprint Review; it returns to the Product Backlog."
+    ]
+  }
+]
